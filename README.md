@@ -1,4 +1,5 @@
 💰 SpendSense AIy
+https://aistudio.google.com/apps/120a2ca8-216e-4116-b409-3b18b2284b85?showAssistant=true&showCode=true
 
 Smart Expense Tracker with AI-Powered Financial Insights
 
