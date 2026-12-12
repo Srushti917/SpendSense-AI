@@ -1,4 +1,4 @@
-💰 SpendSense AI
+💰 SpendSense AIy
 
 Smart Expense Tracker with AI-Powered Financial Insights
 
